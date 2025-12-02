@@ -8,25 +8,32 @@ function Content() {
       <div className={styles.container}>
         {/* LEFT SIDE */}
         <div className={styles.left}>
-          {/* Headline container */}
           <div className={styles.headlines}>
             <h1 className={styles.titleTop}>DIGITAL SOLUTIONS</h1>
+
+            <button className={styles.ctaBtn}>
+              <div className={styles.shapeWrapper}>
+                <img src="/Shape.svg" alt="shape" className={styles.shape} />
+
+                <div className={styles.iconCircle}>
+                  <img src="/Icon.svg" alt="icon" />
+                </div>
+              </div>
+
+              <span>START A PROJECT</span>
+            </button>
+
             <h1 className={styles.titleBottom}>THAT DRIVE SUCCESS</h1>
           </div>
 
-          {/* CTA BUTTON */}
-          <button className={styles.ctaBtn}>
-            <span>START A PROJECT</span>
-          </button>
-
-          {/* Description */}
+          {/* DESCRIPTION */}
           <p className={styles.description}>
             At NexGen, we believe in the transformative power of digital
             solutions. Our team of experts is dedicated to helping businesses
             thrive in the fast-paced digital landscape.
           </p>
 
-          {/* TAGS ROW */}
+          {/* TAGS */}
           <div className={styles.tags}>
             <span>MARKETING</span>
             <span>• WEBSITE DESIGN</span>
@@ -37,21 +44,27 @@ function Content() {
           </div>
         </div>
 
-        {/* RIGHT SIDE */}
-        {/* <div className={styles.right}>
-          <div className={styles.previewBox}>
-            <img src="/preview.png" alt="Preview" />
-          </div>
+        <div className={styles.card}>
+          {/* Overlay Button */}
 
-          <div className={styles.projectText}>
-            <h3>ESTATEIN REAL ESTATE</h3>
-            <p>Web Development.</p>
+          <button className={styles.cardBtn}>
+            
+            <img src="/icon.png" alt="icon" />
+          </button>
+
+          {/* Card Image */}
+          <img src="/image.svg" alt="image" className={styles.cardImg} />
+
+          {/* Text Section */}
+          <div className={styles.cardInfo}>
+            <h3 className={styles.cardTitle}>ESTATEIN REAL ESTATE</h3>
+            <p className={styles.cardText}>Web Development.</p>
           </div>
         </div>
-      </div> */}
+      </div>
 
-        {/* BOTTOM STATS */}
-        {/* <div className={styles.statsRow}>
+      {/* BOTTOM STATS */}
+      <div className={styles.statsRow}>
         <div className={styles.statBox}>
           <p className={styles.statLabel}>CLIENTS</p>
           <p className={styles.statValue}>200+</p>
@@ -75,7 +88,12 @@ function Content() {
         <div className={styles.statBox}>
           <p className={styles.statLabel}>YEARS OF EXPERIENCE</p>
           <p className={styles.statValue}>10+</p>
-        </div> */}
+        </div>
+        <div className={styles.statButton}>
+          <img src="/Vector.png" alt="icon"  className={styles.moreIcon}/>
+          <p className={styles.statLabel}>KNOW MORE</p>
+        </div>
+        
       </div>
     </main>
   );
